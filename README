@@ -1,0 +1,19 @@
+# Retail Demand Forecasting
+
+## Problem
+Predict product-level demand to improve inventory management and reduce stockouts.
+
+## Dataset
+169K+ records from Kaggle retail dataset.
+
+## Approach
+- Data cleaning and feature engineering
+- EDA for seasonality and trends
+- Models: ARIMA, Random Forest, RNN
+
+## Results
+- Achieved 80% R² score
+- Improved forecasting accuracy
+
+## Tech Stack
+Python, Pandas, Matplotlib
